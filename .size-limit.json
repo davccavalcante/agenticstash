@@ -1,0 +1,68 @@
+[
+  {
+    "name": "@takk/agenticstash (ESM core)",
+    "path": "dist/index.js",
+    "limit": "12 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash (CJS core)",
+    "path": "dist/index.cjs",
+    "limit": "12 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/record",
+    "path": "dist/record/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/replay",
+    "path": "dist/replay/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/storage",
+    "path": "dist/storage/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/fork",
+    "path": "dist/fork/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/diff",
+    "path": "dist/diff/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/interceptors",
+    "path": "dist/interceptors/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/mcp",
+    "path": "dist/mcp/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/seal",
+    "path": "dist/seal/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/agenticstash/edge (ESM)",
+    "path": "dist/edge/index.js",
+    "limit": "12 kB",
+    "brotli": true
+  }
+]
